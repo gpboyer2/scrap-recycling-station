@@ -87,4 +87,4 @@ npm run client
 
 ## License
 
-MIT
+MITNC-1.0（MIT + NO CLAUDE）—— 见 [LICENSE](LICENSE)。
